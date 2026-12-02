@@ -1,0 +1,28 @@
+# Raw sequencing data
+raw_data/
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+
+# Alignment files
+*.sam
+*.bam
+*.bai
+
+# Reference genome and annotation
+reference/*.fa
+reference/*.fa.gz
+reference/*.fasta
+reference/*.fasta.gz
+reference/*.gtf
+reference/*.gtf.gz
+
+# Analysis results
+results/
+
+# Temporary files
+*.tmp
+*.log
+*.out
+*.err
