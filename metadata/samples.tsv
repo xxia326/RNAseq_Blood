@@ -1,0 +1,16 @@
+sample_id	genotype	infection	group	read1	read2
+SRR7821949	WT	Case	WT_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821949_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821949_2.fastq.gz
+SRR7821950	WT	Case	WT_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821950_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821950_2.fastq.gz
+SRR7821951	WT	Case	WT_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821951_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821951_2.fastq.gz
+SRR7821952	WT	Case	WT_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821952_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821952_2.fastq.gz
+SRR7821953	WT	Case	WT_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821953_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821953_2.fastq.gz
+SRR7821968	WT	Control	WT_Control	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821968_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821968_2.fastq.gz
+SRR7821969	WT	Control	WT_Control	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821969_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821969_2.fastq.gz
+SRR7821970	WT	Control	WT_Control	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821970_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821970_2.fastq.gz
+SRR7821954	DKO	Case	DKO_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821954_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821954_2.fastq.gz
+SRR7821955	DKO	Case	DKO_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821955_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821955_2.fastq.gz
+SRR7821956	DKO	Case	DKO_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821956_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821956_2.fastq.gz
+SRR7821957	DKO	Case	DKO_Case	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821957_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821957_2.fastq.gz
+SRR7821971	DKO	Control	DKO_Control	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821971_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821971_2.fastq.gz
+SRR7821972	DKO	Control	DKO_Control	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821972_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821972_2.fastq.gz
+SRR7821973	DKO	Control	DKO_Control	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821973_1.fastq.gz	/data/courses/rnaseq_course/toxoplasma_de/reads_Blood/SRR7821973_2.fastq.gz

@@ -26,3 +26,9 @@ results/
 *.log
 *.out
 *.err
+
+# HISAT2 index files
+reference/index/
+*.ht2
+*.ht2l
+
